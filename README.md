@@ -1,4 +1,4 @@
-# Automatización IA para PYMEs Españolas · Pack de 54 Casos Reales
+# Automatización IA para PYMEs Españolas · Pack de 52 Casos Reales
 
 > **Prompts, plantillas y datos de ejemplo para que cualquier PYME española automatice sus procesos financieros, operativos y comerciales con Claude Code en minutos.**
 
@@ -8,7 +8,7 @@ Creado por **[Isaac Romà](https://isaacroma.com)** — economista, 20 años com
 
 ## ¿Qué es esto?
 
-Una colección de **54 casos prácticos** de automatización empresarial resueltos con Claude Code. Cada caso incluye:
+Una colección de **52 casos prácticos** de automatización empresarial resueltos con Claude Code. Cada caso incluye:
 
 - **Prompt listo para usar** (`prompt.txt`) — pégalo en Claude Code y ejecuta
 - **CSVs de ejemplo** con datos ficticios realistas (nombres, importes, fechas)
@@ -16,6 +16,12 @@ Una colección de **54 casos prácticos** de automatización empresarial resuelt
 - **Diseño visual** para los entregables (`diseno.txt`)
 
 Resultado: dashboards HTML, Excels multipestaña, PDFs ejecutivos y secuencias automatizadas, en 5 minutos.
+
+---
+
+## ⚖️ Aviso legal
+
+Todo este repositorio es **material de formación** con datos ficticios. Los prompts y ejemplos no son software certificado ni constituyen asesoramiento fiscal, legal, laboral ni financiero, y se ofrecen "tal cual", sin garantía de ningún tipo (ver [LICENSE](LICENSE)). Pueden contener errores y quedar desactualizados por cambios normativos. Revisa siempre los resultados con un profesional antes de aplicarlos en tu empresa. El autor no asume responsabilidad alguna por el uso que se haga de este material.
 
 ---
 
@@ -68,7 +74,7 @@ En el `LEEME.md` de cada caso tienes la ruta exacta de exportación para los ERP
 - `caso-22-cuadro-mando-direccion`
 - `caso-54-cobros-dso` — Secuencia automática de cobros + aging + DSO ✅
 
-*(La lista completa de 54 casos se va publicando semanalmente. Suscríbete para avisos: [isaacroma.com/blog](https://isaacroma.com/blog))*
+*(La lista completa de 52 casos se va publicando semanalmente. Suscríbete para avisos: [isaacroma.com/blog](https://isaacroma.com/blog))*
 
 ---
 
