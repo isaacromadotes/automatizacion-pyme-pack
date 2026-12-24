@@ -42,9 +42,7 @@ Si el ERP no exporta directamente a CSV, saca a Excel y guarda como CSV (separad
 
 **Isaac Romà** — economista, ex-CEO/CFO/COO, 20 años de C-Suite. Trabajo con PYMEs de 1-50M€ en industria, mayoristas y construcción.
 
-- 🔍 **Diagnóstico inicial:** 750 €
-- ⚙️ **2 o 3 automatizaciones a medida:** desde 4.500 €
-- 🤝 **Acompañamiento mensual:** 300 €/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 Reserva 30 min: https://calendly.com/asesor-online-ia/30min
 

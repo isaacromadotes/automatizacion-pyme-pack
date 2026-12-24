@@ -43,9 +43,7 @@ Mercadona, Carrefour, Lidl, Dia o Eroski piden una bajada del 3% y el gerente ac
 
 Soy **Isaac Romà**, economista y ex-CEO/CFO/COO con **20 años en C-Suite**. Ayudo a **PYMEs españolas de 1-50 M€** del sector **industria, mayoristas y construcción** a automatizar operaciones con IA traduciendo cada mejora a impacto directo en P&L, EBITDA y caja.
 
-- 🔍 **Diagnóstico inicial:** 750 €
-- ⚙️ **2 o 3 automatizaciones a medida:** desde 4.500 €
-- 🤝 **Acompañamiento mensual:** 300 €/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 **Reserva 30 min de diagnóstico gratuito:** https://calendly.com/asesor-online-ia/30min
 

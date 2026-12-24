@@ -6,7 +6,7 @@ CONTEXTO
 - Empresa emisora: [EMPRESA] (por defecto: Asesoría Martínez y Asociados, NIF B12345678, IBAN ES91 2100 0418 4502 0005 1332)
 - Periodo: [MES AÑO] (por defecto: junio 2026)
 - Datos de entrada: @clientes.csv con 400 clientes → id, empresa, NIF, email, IBAN, cuota mensual, extras y forma de pago
-- Ruta de trabajo: @C:\Users\isaac\Downloads\Ejemplo Claude Code\Vídeo 16\facturacion_junio\
+- Ruta de trabajo: @ruta/
 
 PASOS A EJECUTAR
 
@@ -54,7 +54,7 @@ PASOS A EJECUTAR
    - Pestaña 2: detalle por cliente (todas las columnas + estado)
    - Pestaña 3: incidencias detectadas
 
-Guarda TODO en @C:\Users\isaac\Downloads\Ejemplo Claude Code\Vídeo 16\facturacion_junio\ organizado en subcarpetas: /facturas_html/, /emails_html/, /remesa_sepa/, /resumen/.
+Guarda TODO en @ruta/ organizado en subcarpetas: /facturas_html/, /emails_html/, /remesa_sepa/, /resumen/.
 
 ---
 Sobre este agente

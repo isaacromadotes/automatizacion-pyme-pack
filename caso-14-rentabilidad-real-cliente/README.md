@@ -41,9 +41,7 @@ En una PYME mayorista, industrial o de construcción el ranking de clientes por 
 **Isaac Romà** — economista, ex-CEO/CFO/COO, 20 años en C-Suite.
 Ayudo a **PYMEs industriales, mayoristas y de construcción (1-50M€)** a automatizar operaciones y recuperar margen con IA aplicada al negocio real, no a la tecnología.
 
-- 🔍 **Diagnóstico inicial:** 750 €
-- ⚙️ **Automatización a medida:** desde 4.500 €
-- 🤝 **Acompañamiento mensual:** 300 €/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 **Reserva 30 min conmigo:** https://calendly.com/asesor-online-ia/30min
 

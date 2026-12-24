@@ -40,9 +40,7 @@ Las gestorías y asesorías fiscales españolas con 200-500 clientes gestionan l
 
 Soy **Isaac Romà**, economista y ex-CEO/CFO/COO con 20 años en C-Suite. Ayudo a PYMEs españolas de **1-50M€** (industria, mayoristas y construcción) a automatizar procesos ejecutivos y traducir operaciones a impacto financiero real (EBITDA, caja, margen).
 
-- **Diagnóstico inicial:** 750€
-- **Automatización a medida:** desde 4.500€
-- **Acompañamiento mensual:** 300€/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 **Reserva 30 min gratis:** [calendly.com/asesor-online-ia/30min](https://calendly.com/asesor-online-ia/30min)
 

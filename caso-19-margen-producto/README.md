@@ -12,6 +12,7 @@ En una PYME industrial o de distribución con catálogo de 50-200 referencias, e
 |---|---|
 | `LEEME.md` | Documento inicial con la explicación del caso. |
 | `prompt.txt` | Prompt listo para pegar en Claude Code. |
+| `instrucciones_para_crear_tabla_excel.txt` | Guía de estilo para el Excel. |
 | `ventas_12m.csv` | Ventas mensuales de 10 referencias durante 12 meses. |
 | `costes_referencia.csv` | Costes desglosados por referencia (material, mano de obra, logística). |
 
@@ -37,9 +38,7 @@ En una PYME industrial o de distribución con catálogo de 50-200 referencias, e
 **Isaac Romà** — economista, ex-CEO/CFO/COO, 20 años en C-Suite.
 Ayudo a **PYMEs industriales, mayoristas y de construcción (1-50M€)** a automatizar operaciones y recuperar margen con IA aplicada al negocio real, no a la tecnología.
 
-- 🔍 **Diagnóstico inicial:** 750 €
-- ⚙️ **Automatización a medida:** desde 4.500 €
-- 🤝 **Acompañamiento mensual:** 300 €/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 **Reserva 30 min conmigo:** https://calendly.com/asesor-online-ia/30min
 

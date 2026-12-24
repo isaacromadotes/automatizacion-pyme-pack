@@ -48,7 +48,7 @@ Ejecuta estos pasos en orden:
    Arranca el servidor cuando termines.
 
 6. ENTREGABLE EXCEL
-   Genera un Excel con el análisis completo por canal siguiendo las instrucciones de diseño en @"C:\Users\TU_USUARIO\Downloads\Ejemplo Claude Code\Vídeo 23\instrucciones_para_crear_tabla_excel"
+   Genera un Excel con el análisis completo por canal siguiendo las instrucciones de diseño en @instrucciones_para_crear_tabla_excel.txt
 
 7. INFORME HTML EJECUTIVO
    Genera un informe en HTML con gráficos y simulación para una reunión de dirección. Diseño tipo Baker McKenzie: fondo oscuro, tipografía serif premium, layout que transmita autoridad y sofisticación de consultoría de primer nivel.

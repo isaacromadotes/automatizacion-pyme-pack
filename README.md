@@ -12,8 +12,7 @@ Una colección de **52 casos prácticos** de automatización empresarial resuelt
 
 - **Prompt listo para usar** (`prompt.txt`) — pégalo en Claude Code y ejecuta
 - **CSVs de ejemplo** con datos ficticios realistas (nombres, importes, fechas)
-- **Guía paso a paso** (`LEEME.md`) con mapeo a ERPs reales: A3, Sage, Holded, SAP, Odoo, Contasol
-- **Diseño visual** para los entregables (`diseno.txt`)
+- **Guía paso a paso** (`README.md`) con mapeo a ERPs reales: A3, Sage, Holded, SAP, Odoo, Contasol
 
 Resultado: dashboards HTML, Excels multipestaña, PDFs ejecutivos y secuencias automatizadas, en 5 minutos.
 
@@ -29,52 +28,79 @@ Todo este repositorio es **material de formación** con datos ficticios. Los pro
 
 1. Descarga la carpeta del caso que te interese
 2. Abre Claude Code en esa carpeta
-3. Arrastra el `LEEME.md` y el `prompt.txt` a la ventana de Claude Code
+3. Arrastra el `README.md` y el `prompt.txt` a la ventana de Claude Code
 4. Añade tus propios CSVs (o usa los de ejemplo)
 5. Pega el prompt y ejecuta
 
-En el `LEEME.md` de cada caso tienes la ruta exacta de exportación para los ERPs más comunes en España.
+En el `README.md` de cada caso tienes la ruta exacta de exportación para los ERPs más comunes en España.
 
 ---
 
 ## Casos disponibles
 
+Hay 52 casos. La numeración llega al 54 porque el 22 y el 25 no existen. Cada caso aparece una vez, en su sector principal.
+
 ### 🏭 Industria y fabricación
-- `caso-01-mantenimiento-predictivo` — Reducir paros no anunciados
-- `caso-02-oee-tiempo-real` — Medición automática de OEE
-- `caso-03-margen-industrial` — Control de costes y márgenes
-- `caso-04-cierre-mensual-industrial` — Automatizar cierre contable
+- [`caso-01-cierre-mensual`](caso-01-cierre-mensual/) — El cierre del mes tarda demasiado
+- [`caso-07-diagnostico-inventario`](caso-07-diagnostico-inventario/) — Te sobra stock y, a la vez, te faltan piezas
+- [`caso-13-pedidos-email-erp`](caso-13-pedidos-email-erp/) — Del email al programa de gestión, a mano
+- [`caso-17-cierre-produccion`](caso-17-cierre-produccion/) — No sabes cuánto cuesta fabricar cada producto
+- [`caso-19-margen-producto`](caso-19-margen-producto/) — Vendes mucho, pero no sabes qué deja margen
+- [`caso-31-mantenimiento-correctivo-industrial`](caso-31-mantenimiento-correctivo-industrial/) — Las máquinas paran sin avisar
+- [`caso-37-coste-real-pyme-industrial`](caso-37-coste-real-pyme-industrial/) — Pones precios como siempre
+- [`caso-43-dashboard-ejecutivo-semanal`](caso-43-dashboard-ejecutivo-semanal/) — La reunión de los lunes va con datos viejos
+- [`caso-49-reporting-financiero-banco-30min`](caso-49-reporting-financiero-banco-30min/) — El banco te pide el informe trimestral
 
 ### 🏗️ Construcción
-- `caso-05-certificaciones-obra` — Flujo de caja de certificaciones
-- `caso-06-partes-obra-digitales`
-- `caso-07-prl-subcontratas`
-- `caso-08-control-margen-obra`
+- [`caso-03-control-obra`](caso-03-control-obra/) — No sabes si la obra gana dinero hasta que acaba
+- [`caso-09-partes-obra`](caso-09-partes-obra/) — Los partes de obra siguen en papel
+- [`caso-15-certificaciones-obra`](caso-15-certificaciones-obra/) — Certificas tarde y cobras tarde
+- [`caso-21-extras-obra-firma`](caso-21-extras-obra-firma/) — Los extras de obra se pactan de palabra
+- [`caso-27-tesoreria-obras`](caso-27-tesoreria-obras/) — El dinero de todas las obras está mezclado
+- [`caso-33-reporting-trimestral-socios-banco`](caso-33-reporting-trimestral-socios-banco/) — El informe para los socios y el banco
+- [`caso-39-posicion-financiera-por-obra`](caso-39-posicion-financiera-por-obra/) — No sabes cuánto te deben por cada obra
+- [`caso-45-licitaciones-obra-publica`](caso-45-licitaciones-obra-publica/) — Te enteras tarde de las licitaciones
+- [`caso-51-delegar-sin-perder-control-constructora`](caso-51-delegar-sin-perder-control-constructora/) — Cada compra y cada problema pasan por ti
 
 ### 📦 Mayoristas y distribución
-- `caso-09-margen-cliente` — Margen real por cliente
-- `caso-10-dso-cobros` — Reducción de días medios de cobro
-- `caso-11-pedidos-multicanal` — Automatizar pedidos manuales
+- [`caso-02-pedidos-email`](caso-02-pedidos-email/) — Alguien teclea los pedidos que llegan por email
+- [`caso-08-cobros-dso`](caso-08-cobros-dso/) — Las facturas vencidas se reclaman tarde
+- [`caso-14-rentabilidad-real-cliente`](caso-14-rentabilidad-real-cliente/) — Tu mejor cliente puede estar costándote dinero
+- [`caso-20-prevision-demanda-pedido-optimo`](caso-20-prevision-demanda-pedido-optimo/) — Se compra a ojo
+- [`caso-26-dashboard-comercial`](caso-26-dashboard-comercial/) — No sabes qué vendedor o zona deja margen
+- [`caso-32-forecast-tesoreria-mayorista`](caso-32-forecast-tesoreria-mayorista/) — Tu Excel de caja solo mira hacia atrás
+- [`caso-38-factura-electronica-b2b-2027`](caso-38-factura-electronica-b2b-2027/) — Cada cliente pide la factura electrónica a su manera
+- [`caso-44-erosion-margen-mayorista`](caso-44-erosion-margen-mayorista/) — Vendes lo mismo y ganas menos
+- [`caso-50-stock-sin-rotacion`](caso-50-stock-sin-rotacion/) — Tienes producto que no se mueve
 
 ### 🥬 Agroalimentario
-- `caso-12-pedidos-gran-distribucion`
-- `caso-13-registros-appcc`
-- `caso-14-trazabilidad-lotes`
+- [`caso-05-trazabilidad`](caso-05-trazabilidad/) — Te piden un lote y nadie lo encuentra
+- [`caso-11-pedidos-edi`](caso-11-pedidos-edi/) — Los pedidos EDI de los supermercados se teclean
+- [`caso-23-rentabilidad-canal`](caso-23-rentabilidad-canal/) — El canal que más factura no es el que más deja
+- [`caso-29-coste-real-gran-distribucion`](caso-29-coste-real-gran-distribucion/) — El supermercado te pide bajar el precio
+- [`caso-35-estacionalidad-tesoreria-agroalimentario`](caso-35-estacionalidad-tesoreria-agroalimentario/) — La campaña se lleva toda la caja
+- [`caso-41-auditoria-ifs-v8-agroalimentario`](caso-41-auditoria-ifs-v8-agroalimentario/) — Llega la auditoría IFS y faltan papeles
+- [`caso-47-alerta-variacion-coste-materia-prima`](caso-47-alerta-variacion-coste-materia-prima/) — Sube la materia prima y tu precio no
+- [`caso-53-planificacion-produccion-ventas-stock`](caso-53-planificacion-produccion-ventas-stock/) — Producción no sabe qué vende ventas
 
-### ⚖️ Asesorías y despachos
-- `caso-15-entrada-facturas-despachos`
-- `caso-16-vencimientos-fiscales`
-- `caso-17-estado-expedientes`
-
-### 💼 Finanzas y gestión
-- `caso-18-ebitda-dashboard`
-- `caso-19-ratio-solvencia`
-- `caso-20-van-tir-inversiones`
-- `caso-21-presupuesto-tesoreria`
-- `caso-22-cuadro-mando-direccion`
-- `caso-54-cobros-dso` — Secuencia automática de cobros + aging + DSO ✅
-
-*(La lista completa de 52 casos se va publicando semanalmente. Suscríbete para avisos: [isaacroma.com/blog](https://isaacroma.com/blog))*
+### ⚖️ Asesorías y servicios
+- [`caso-04-facturas`](caso-04-facturas/) — Meter facturas de proveedor a mano
+- [`caso-06-rentabilidad-clientes`](caso-06-rentabilidad-clientes/) — Clientes que facturan mucho y dejan poco
+- [`caso-10-vencimientos-fiscales`](caso-10-vencimientos-fiscales/) — Los plazos de impuestos se controlan de memoria
+- [`caso-12-desviaciones-proyectos`](caso-12-desviaciones-proyectos/) — Proyectos que se comen las horas sin avisar
+- [`caso-16-facturacion-asesoria`](caso-16-facturacion-asesoria/) — Facturar a todos tus clientes lleva días
+- [`caso-18-cuadro-mando-aprobaciones`](caso-18-cuadro-mando-aprobaciones/) — Todo espera a que tú lo apruebes
+- [`caso-24-propuestas-comerciales`](caso-24-propuestas-comerciales/) — Cada propuesta comercial te lleva días
+- [`caso-28-rentabilidad-clientes-asesoria`](caso-28-rentabilidad-clientes-asesoria/) — Todos pagan cuota, pero unos dan más trabajo
+- [`caso-30-forecast-tesoreria-90-dias`](caso-30-forecast-tesoreria-90-dias/) — No sabes si habrá dinero el mes que viene
+- [`caso-34-deteccion-churn-clientes`](caso-34-deteccion-churn-clientes/) — Clientes que se van sin avisar
+- [`caso-36-leads-multicanal-servicios`](caso-36-leads-multicanal-servicios/) — Contactos que nadie llama
+- [`caso-40-rentabilidad-por-tipo-servicio`](caso-40-rentabilidad-por-tipo-servicio/) — Hay servicios que dan más trabajo que dinero
+- [`caso-42-alerta-temprana-fuga-clientes`](caso-42-alerta-temprana-fuga-clientes/) — Los buenos clientes se enfrían y nadie lo ve
+- [`caso-46-liberar-horas-equipo-asesoria`](caso-46-liberar-horas-equipo-asesoria/) — El equipo no da más de sí
+- [`caso-48-dependencia-clientes-grandes`](caso-48-dependencia-clientes-grandes/) — Dependes de unos pocos clientes
+- [`caso-52-informe-trimestral-valor-asesoria`](caso-52-informe-trimestral-valor-asesoria/) — El cliente te regatea porque no ve tu trabajo
+- [`caso-54-cobros-sin-seguimiento-dso`](caso-54-cobros-sin-seguimiento-dso/) — Facturas bien, pero cobras tarde
 
 ---
 

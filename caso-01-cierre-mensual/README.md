@@ -41,10 +41,7 @@ Tu cierre mensual tarda 10-15 días: recopilar datos del ERP, consolidar costes 
 
 Soy **Isaac Romà**, economista y ex-CEO/CFO/COO con 20 años en C-Suite. Ayudo a PYMEs españolas (1-50M€) de industria, mayoristas y construcción a automatizar su gestión con IA.
 
-**Servicios:**
-- 🔍 **Diagnóstico de automatización**: 750€
-- ⚙️ **Automatización llave en mano**: desde 4.500€
-- 🤝 **Acompañamiento mensual**: 300€/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 **Reserva 30 min gratis**: [calendly.com/asesor-online-ia/30min](https://calendly.com/asesor-online-ia/30min)
 

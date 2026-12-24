@@ -12,6 +12,7 @@ En un mayorista o distribuidor con catálogo de 500 a 5.000 referencias, el resp
 |---|---|
 | `LEEME.md` | Documento inicial con la explicación del caso. |
 | `prompt.txt` | Prompt listo para pegar en Claude Code. |
+| `instrucciones_para_crear_tabla_excel.txt` | Guía de estilo para el Excel. |
 | `ventas_12m.csv` | Histórico de ventas semanales de los últimos 12 meses (60 referencias × 52 semanas). |
 | `stock_actual.csv` | Stock actual por referencia, coste unitario, proveedor y plazo de entrega. |
 | `pedidos_pendientes.csv` | Pedidos cursados aún no recepcionados, con cantidad y fecha prevista. |
@@ -39,9 +40,7 @@ En un mayorista o distribuidor con catálogo de 500 a 5.000 referencias, el resp
 **Isaac Romà** — economista, ex-CEO/CFO/COO, 20 años en C-Suite.
 Ayudo a **PYMEs industriales, mayoristas y de construcción (1-50M€)** a automatizar operaciones y recuperar margen con IA aplicada al negocio real, no a la tecnología.
 
-- 🔍 **Diagnóstico inicial:** 750 €
-- ⚙️ **Automatización a medida:** desde 4.500 €
-- 🤝 **Acompañamiento mensual:** 300 €/mes
+El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
 👉 **Reserva 30 min conmigo:** https://calendly.com/asesor-online-ia/30min
 
