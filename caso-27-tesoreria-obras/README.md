@@ -41,6 +41,8 @@ Ayudo a **PYMEs industriales, mayoristas y de construcción (1-50M€)** a autom
 
 El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
+**Automatización a medida:** desde 2.500 €
+
 👉 **Reserva 30 min conmigo:** https://calendly.com/asesor-online-ia/30min
 
 ---

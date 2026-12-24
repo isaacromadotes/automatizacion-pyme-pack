@@ -45,6 +45,8 @@ Columnas mínimas en `facturas_pendientes.csv`: cliente, nº factura, importe, f
 
 El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas algo más, escríbeme: [isaac@isaacroma.com](mailto:isaac@isaacroma.com).
 
+**Automatización a medida:** desde 2.500 €
+
 👉 Reserva 30 min: https://calendly.com/asesor-online-ia/30min
 
 ---
