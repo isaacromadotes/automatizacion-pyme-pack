@@ -22,7 +22,8 @@ Tu tarea, paso a paso:
 
 5. CALCULAR TOTALES — Para cada línea:
    - Precio unitario × cantidad = subtotal línea
-   - Aplica el descuento general del cliente
+   - Suma las líneas y aplica el descuento general del cliente sobre esa suma
+   - Redondea a céntimos al final, no línea a línea
    - Calcula base imponible, IVA (21%) y total
 
 6. GENERAR PEDIDO — Crea una web HTML profesional con:

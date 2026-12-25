@@ -5,7 +5,8 @@ Eres un director de ejecución de obra con 20 años de experiencia en control ec
 CONTEXTO:
 - Empresa: [EMPRESA] (ej: Promociones García S.L.)
 - Obra: [NOMBRE OBRA] (ej: Residencial Mirador)
-- Presupuesto total: indicado en presupuesto_obra.csv
+- Presupuesto de coste: indicado en presupuesto_obra.csv (lo que te cuesta a ti, no lo que cobras)
+- Precio de venta de la obra, sin IVA: [PRECIO DE VENTA] (ej: 1.400.000 €). Si no lo sé, sigue sin él y dime que no puedes calcular el beneficio
 - Mes de corte: [MES AÑO] (ej: Septiembre 2026)
 
 ARCHIVOS DE ENTRADA (arrastra los 3 CSVs junto con este prompt):
@@ -26,8 +27,15 @@ Para cada partida calcula:
 - Coste proporcional al avance: (presupuesto × avance%) = lo que debería haber costado
 - Desviación absoluta (€): coste real − coste proporcional
 - Desviación relativa (%): desviación / coste proporcional × 100
-- Proyección de coste final (EAC): coste real / avance% × 100 (si avance > 0)
+- Proyección de coste final (EAC): coste real / avance% × 100. Si el avance es 0, usa el presupuesto de la partida
+- Si el avance es menor del 20%, marca la proyección como orientativa
 - Desviación proyectada vs presupuesto: EAC − presupuesto
+
+Para la obra entera calcula:
+- Avance global: suma de (presupuesto × avance%) / presupuesto total
+- Coste final previsto: suma de los EAC
+- Beneficio previsto al empezar: precio de venta − presupuesto
+- Beneficio previsto ahora: precio de venta − coste final previsto
 
 Paso 3 · Semáforo automático por partida
 Asigna semáforo según desviación relativa:
@@ -37,18 +45,19 @@ Asigna semáforo según desviación relativa:
 - ⚪ Gris: partida sin avance (0%) — no evaluable aún
 
 Paso 4 · Análisis de certificaciones
-- Total certificado acumulado vs total ejecutado real
+- Total certificado acumulado vs valor de la obra hecha (precio de venta × avance global)
 - Certificaciones pendientes de cobro
-- Ratio certificación/ejecución (si < 90%, alerta de infrafacturación)
-- Cash flow de obra: cobrado − ejecutado
+- Ratio certificado / valor de la obra hecha: si es < 90%, alerta de que certificas tarde; si es > 110%, alerta de que has certificado por delante y ese dinero no es beneficio
+- Sin precio de venta, no calcules este ratio
+- Caja de la obra: cobrado − coste real (supone que ya has pagado todos los costes; dilo)
 
 Paso 5 · Dashboard web interactivo
 Genera una página HTML con diseño profesional que incluya:
 a) Cabecera: nombre obra, empresa, fecha corte, presupuesto total
-b) KPIs principales: presupuesto, ejecutado, % avance global, desviación global €, cash flow
+b) KPIs principales: beneficio previsto al empezar y ahora, coste final previsto, % avance global, desviación global €, caja de la obra
 c) Tabla de partidas con semáforo: código, descripción, presupuesto, coste real, avance%, desviación%, EAC, semáforo
 d) Gráfico de barras: presupuesto vs coste real por partida (resaltando en rojo las que superan)
-e) Gráfico de línea: certificación acumulada vs ejecución acumulada por mes
+e) Gráfico: certificado y cobrado acumulados por mes. El coste solo se conoce a fecha de corte: no inventes el de cada mes
 f) Sección de alertas: partidas en rojo con recomendación de acción
 
 Arranca un servidor local para visualizarlo en el navegador.

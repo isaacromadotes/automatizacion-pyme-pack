@@ -1,6 +1,6 @@
-# Caso 03 · Control de Costes de Obra en Tiempo Real — Sabe si ganas o pierdes antes de acabar
+# Caso 03 · Control de Costes de Obra — Sabe si ganas o pierdes antes de acabar
 
-> Pack listo para implementar en constructoras y promotoras españolas. Resultado: cuadro de control con semáforo por partida, proyección de coste final y alertas automáticas en minutos, no en semanas.
+> Pack listo para implementar en constructoras y promotoras españolas. Resultado: cuadro de control con semáforo por partida, coste final previsto, beneficio previsto y avisos.
 
 ## 🎯 Problema que resuelve
 
@@ -10,7 +10,6 @@ En la mayoría de constructoras y promotoras, el control de costes se hace en un
 
 | Archivo | Qué es |
 |---|---|
-| `LEEME.md` | Guía original del caso |
 | `prompt.txt` | Prompt listo para pegar en Claude Code |
 | `presupuesto_obra.csv` | Presupuesto por partida (obra ejemplo: 1,2M€) |
 | `costes_reales.csv` | Costes ejecutados por partida con % de avance |
@@ -21,7 +20,7 @@ En la mayoría de constructoras y promotoras, el control de costes se hace en un
 1. **Descarga** los archivos de esta carpeta.
 2. **Abre** `prompt.txt` y cópialo.
 3. **Pégalo** en Claude Code ([instalación aquí](https://docs.anthropic.com/en/docs/claude-code)).
-4. **Cambia** `[EMPRESA]`, `[NOMBRE OBRA]`, `[MES AÑO]` y `@ruta/` por tus datos reales.
+4. **Cambia** `[EMPRESA]`, `[NOMBRE OBRA]`, `[PRECIO DE VENTA]`, `[MES AÑO]` y `@ruta/` por tus datos reales. Con el ejemplo, usa 1.400.000 € de precio de venta y septiembre de 2026.
 5. **Pulsa Enter**: Claude Code genera dashboard web interactivo + PDF para dirección con semáforos y alertas.
 
 ## 🔌 Cómo exportar los datos desde tu ERP
@@ -32,7 +31,7 @@ En la mayoría de constructoras y promotoras, el control de costes se hace en un
 | **Presto** | Archivo presupuesto → CSV | Seguimiento económico → Ejecución | Certificaciones → Resumen mensual |
 | **Sage Despachos / ContaPlus** | Obras → Presupuesto por capítulos | Analítica → Costes por centro (obra) | Facturación → Certificaciones emitidas |
 | **Odoo (construcción)** | Proyecto → Presupuesto → Exportar | Partes de obra → Costes ejecutados | Facturación proyecto |
-| **SAP Business One** | Proyectos → Presupuesto → Exportar | Controlling → Costes reales por PEP | Facturas emitidas filtradas por obra |
+| **SAP Business One** | Proyectos → Presupuesto → Exportar | Proyectos → Informe de costes del proyecto | Facturas emitidas filtradas por obra |
 
 ⚠️ **Diseñado para construcción, promoción y rehabilitación** (partidas, certificaciones, semáforo de desviación son estándar del sector). Para otros sectores con control de proyecto, hay que adaptar.
 
@@ -53,4 +52,4 @@ El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas a
 
 ---
 
-<sub>**Keywords**: control costes obra tiempo real, dashboard construcción PYME, Claude Code constructora, semáforo desviación partidas, proyección coste final obra, Presto automatización, A3 Construcción integración IA, control económico obra, certificaciones automatizadas, consultor automatización construcción España.</sub>
+<sub>**Keywords**: control costes obra, dashboard construcción PYME, Claude Code constructora, semáforo desviación partidas, proyección coste final obra, Presto automatización, A3 Construcción integración IA, control económico obra, certificaciones automatizadas, consultor automatización construcción España.</sub>
