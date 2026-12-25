@@ -15,6 +15,7 @@ Tu cierre mensual tarda 10-15 días: recopilar datos del ERP, consolidar costes 
 | `balance_sumas_saldos.csv` | Balance de sumas y saldos (ejemplo) |
 | `costes_produccion.csv` | Costes por centro de coste (ejemplo) |
 | `ventas_mes.csv` | Facturación del mes por cliente (ejemplo) |
+| `mes_anterior.csv` | Opcional: resultado del mes anterior, para ver qué se desvía (ejemplo) |
 
 ## 🚀 Cómo usarlo en 5 pasos
 

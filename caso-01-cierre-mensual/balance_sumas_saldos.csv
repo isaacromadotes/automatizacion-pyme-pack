@@ -1,18 +1,26 @@
 Cuenta,Descripcion,Debe,Haber,Saldo
-700000,Ventas de productos terminados,0,485320.50,485320.50
-700001,Ventas subproductos,0,12450.00,12450.00
-600000,Compras materias primas,198720.30,0,198720.30
-601000,Compras componentes,34510.00,0,34510.00
-620000,Gastos personal producción,87640.00,0,87640.00
-621000,Gastos personal administración,42300.00,0,42300.00
-622000,Reparaciones y conservación,6890.00,0,6890.00
-628000,"Suministros (luz, gas, agua)",18430.00,0,18430.00
-625000,Seguros,4250.00,0,4250.00
-629000,Otros servicios,3120.00,0,3120.00
-640000,Sueldos y salarios,95400.00,0,95400.00
-642000,Seguridad Social empresa,28620.00,0,28620.00
-681000,Amortización inmovilizado,12800.00,0,12800.00
-662000,Intereses deudas largo plazo,3450.00,0,3450.00
+100000,Capital social,0.00,60000.00,60000.00
+113000,Reservas voluntarias,0.00,182280.00,182280.00
+170000,Deudas a largo plazo con bancos,0.00,180000.00,180000.00
+213000,Maquinaria,620000.00,0.00,620000.00
+281300,Amortización acumulada de maquinaria,0.00,248000.00,248000.00
+300000,Existencias,84000.00,0.00,84000.00
+400000,Proveedores,187320.00,301540.00,114220.00
+430000,Clientes,420400.00,298760.00,121640.00
+475000,Hacienda Pública acreedora,0.00,21600.00,21600.00
 572000,Bancos,214580.20,186320.00,28260.20
-430000,Clientes,312400.00,298760.00,13640.00
-400000,Proveedores,187320.00,201540.00,14220.00
+600000,Compras de materias primas,198720.30,0.00,198720.30
+601000,Compras de componentes,34510.00,0.00,34510.00
+602000,Compras de consumibles,12480.00,0.00,12480.00
+622000,Reparaciones y conservación,6890.00,0.00,6890.00
+625000,Seguros,4250.00,0.00,4250.00
+628000,"Suministros (luz, gas, agua)",18430.00,0.00,18430.00
+629000,Otros servicios,6750.00,0.00,6750.00
+640000,Sueldos y salarios de producción,74000.00,0.00,74000.00
+640001,Sueldos y salarios de oficina,42300.00,0.00,42300.00
+642000,Seguridad Social de producción,22700.00,0.00,22700.00
+642001,Seguridad Social de oficina,12690.00,0.00,12690.00
+662000,Intereses de deudas,3450.00,0.00,3450.00
+681000,Amortización del inmovilizado material,12800.00,0.00,12800.00
+701000,Ventas de productos terminados,0.00,485320.50,485320.50
+703000,Ventas de subproductos,0.00,12450.00,12450.00

@@ -12,18 +12,19 @@ Tu cierre mensual tarda 10-15 días. Recopilar datos del ERP, consolidar costes 
 | `balance_sumas_saldos.csv` | Balance de sumas y saldos — export típico de ERP |
 | `costes_produccion.csv` | Costes por centro de coste (directos e indirectos) |
 | `ventas_mes.csv` | Detalle de facturación del mes por cliente y pedido |
+| `mes_anterior.csv` | Opcional: resultado del mes anterior, para ver qué se desvía |
 
 ## Cómo usarlo
 
 1. Instala Claude Code → https://docs.anthropic.com/en/docs/claude-code
-2. Copia los 3 CSV en una carpeta de tu ordenador
+2. Copia los CSV en una carpeta de tu ordenador
 3. Abre Claude Code, pega el contenido de `prompt.txt`
 4. Cambia `[EMPRESA]` por el nombre de tu empresa, `[MES AÑO]` por el mes, y `@ruta/` por la ruta donde tengas los CSV
 5. Pulsa Enter y deja que trabaje
 
 ## Datos de ejemplo
 
-Los CSV contienen datos ficticios de "Metalúrgica Pérez" (agosto 2026). Úsalos para probar el prompt tal cual. Cuando funcione, sustituye por los exports reales de tu ERP.
+Los CSV contienen datos ficticios de "Metalúrgica Pérez" (agosto 2026). Llevan a propósito un descuadre de 5.000 € entre las facturas y la contabilidad, para que veas el aviso. Úsalos para probar el prompt tal cual. Cuando funcione, sustituye por los exports reales de tu ERP.
 
 ### ¿De dónde saco estos CSV en mi ERP?
 
