@@ -24,18 +24,21 @@ PASOS:
    - Si existe: usa la cuenta contable asignada
    - Si NO existe: avisa y sugiere la cuenta 4100000 (Acreedores)
    - Comprueba que la forma de pago coincide con el maestro
-   - Si hay facturas pendientes del proveedor, genera una ALERTA con el número y el importe
+   - Comprueba que base + IVA − retención = total, y que las líneas suman la base. Si no cuadra, avísame y no generes el asiento
+   - Comprueba que el receptor de la factura es mi empresa. Si no lo es, avísame
+   - Si hay facturas pendientes del proveedor, genera una ALERTA con cuántas hay y su importe total. Mira también si esta factura podría ser una de ellas, para no contabilizarla dos veces
 
 3. ASIGNACIÓN CONTABLE — Para cada línea de la factura:
    - Busca en el plan contable la cuenta de gasto más adecuada según el concepto
    - Asigna la cuenta de IVA soportado (4720000) con el tipo correcto
    - Si hay retención IRPF, usa la cuenta 4751000
    - Explica brevemente el criterio de asignación
+   - Si dudas entre dos cuentas, dímelo y no lo des por seguro
 
 4. GENERACIÓN DEL ASIENTO — Monta el asiento contable completo:
    - Fecha: la fecha de la factura
-   - Líneas al Debe: cuentas de gasto + IVA soportado (- retención IRPF si aplica)
-   - Líneas al Haber: cuenta del proveedor por el total
+   - Líneas al Debe: cuentas de gasto + IVA soportado
+   - Líneas al Haber: cuenta del proveedor por el total a pagar + retención IRPF (4751000) si aplica
    - Verifica que el asiento CUADRA (suma Debe = suma Haber)
    - Muestra el asiento en formato tabla con: Fecha, Cuenta, Descripción, Debe, Haber
 
@@ -52,7 +55,10 @@ PASOS:
    - Separador: punto y coma (;)
    - Decimales con coma
    - Columnas: Fecha;Cuenta;Descripcion;Debe;Haber
-   - Guárdalo en @ruta/ con nombre asiento_[NºFactura].csv
+   - En la descripción, pon el proveedor y el número de factura
+   - Codificación UTF-8 con BOM, para que Excel lea bien las tildes
+   - Recuérdame que cada programa contable pide sus propias columnas al importar
+   - Guárdalo en @ruta/ con nombre asiento_[NºFactura].csv (cambia la barra / por un guion)
 
 ---
 Sobre este agente

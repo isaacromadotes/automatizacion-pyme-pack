@@ -1,16 +1,15 @@
-# Caso 04 · Entrada Automática de Facturas de Proveedor — De 3 minutos a 30 segundos por factura
+# Caso 04 · Facturas de Proveedor — Del PDF al asiento, sin teclear
 
-> Pack listo para gestorías, asesorías y departamentos de administración. Resultado: factura PDF leída, asiento contable generado y CSV listo para A3/Holded. Ahorro medio: 4h 15min/día (85 facturas × 3 min).
+> Pack listo para gestorías, asesorías y departamentos de administración. Resultado: factura PDF leída, asiento contable cuadrado y CSV para importar. Revísalo siempre antes de contabilizar.
 
 ## 🎯 Problema que resuelve
 
-Una gestoría o departamento de administración de 15 personas procesa unas 85 facturas al día. A 3 min por factura (abrir PDF, buscar proveedor, asignar cuentas, teclear líneas, cuadrar), son **4h 15min diarios tecleando** — trabajo cualificado desperdiciado en tarea repetitiva. Este pack lee el PDF, extrae datos, cruza CIF contra el maestro de proveedores, asigna cuentas según plan contable, genera el asiento Debe/Haber y alerta si hay facturas pendientes del proveedor.
+Abrir el PDF, buscar el proveedor, elegir la cuenta, teclear cada línea y cuadrar. Con 85 facturas al día y 3 minutos cada una, por ejemplo, son **más de 4 horas diarias tecleando**. Este pack lee el PDF, extrae datos, cruza CIF contra el maestro de proveedores, asigna cuentas según plan contable, genera el asiento Debe/Haber y alerta si hay facturas pendientes del proveedor. Trabaja con una factura cada vez. Para muchas facturas, usa el programa gratuito [asientos-contables-claude](https://github.com/isaacromadotes/asientos-contables-claude).
 
 ## 📦 Archivos del pack
 
 | Archivo | Qué es |
 |---|---|
-| `LEEME.md` | Guía original del caso |
 | `prompt.txt` | Prompt listo para pegar en Claude Code |
 | `factura_proveedor.pdf` | Factura ficticia de ejemplo |
 | `maestro_proveedores.csv` | Maestro con CIF, cuentas, forma de pago |
@@ -22,7 +21,7 @@ Una gestoría o departamento de administración de 15 personas procesa unas 85 f
 2. **Abre** `prompt.txt` y cópialo.
 3. **Pégalo** en Claude Code ([instalación aquí](https://docs.anthropic.com/en/docs/claude-code)).
 4. **Cambia** `[EMPRESA]`, `[MES AÑO]` y `@ruta/` por tus datos reales.
-5. **Pulsa Enter**: en 30-60 segundos tienes asiento contable + CSV listo para importar.
+5. **Pulsa Enter**: recibes el asiento contable y un CSV. Con el ejemplo, el total es 5.566,00 €.
 
 ## 🔌 Cómo exportar los datos desde tu ERP
 
@@ -35,7 +34,7 @@ Una gestoría o departamento de administración de 15 personas procesa unas 85 f
 | **Odoo** | Compras → Proveedores → Exportar | Contabilidad → Configuración → Plan contable |
 | **Contaplus / Sage Despachos** | Plan contable → Grupo 40 → Exportar | PGC → Cuentas → Exportar |
 
-⚠️ **Diseñado para gestorías, asesorías y administración** con PGC español. Si usas plan sectorial o cuentas personalizadas, sustituye `plan_contable.csv` por el tuyo. El asiento usa formato Debe/Haber compatible con A3, Holded y la mayoría de programas contables españoles.
+⚠️ **Diseñado para gestorías, asesorías y administración** con PGC español. Si usas plan sectorial o cuentas personalizadas, sustituye `plan_contable.csv` por el tuyo. El CSV lleva Fecha, Cuenta, Descripción, Debe y Haber: cada programa (A3, Holded, Sage…) pide sus propias columnas, así que adáptalo a la plantilla del tuyo antes de importar.
 
 ## 📞 ¿Quieres implementarlo en tu empresa?
 
