@@ -1,16 +1,15 @@
-# Caso 05 · Trazabilidad de Lote en Segundos — Responde a Sanidad en minutos, no en días
+# Caso 05 · Trazabilidad de Lotes — De dónde vino y a quién se vendió
 
-> Pack listo para agroalimentario (conservas, cárnicas, lácteos, panadería, bodegas, aceite). Resultado: trazabilidad hacia atrás y hacia adelante del lote + informe PDF para Sanidad en segundos. Cumple Reglamento CE 178/2002.
+> Pack listo para agroalimentario (conservas, cárnicas, lácteos, panadería, bodegas, aceite). Resultado: trazabilidad hacia atrás y hacia adelante del lote + informe en PDF. Ayuda con la trazabilidad que pide el Reglamento CE 178/2002, pero no la garantiza: depende de tus registros.
 
 ## 🎯 Problema que resuelve
 
-Recibes alerta sanitaria de AESAN o de un cliente. Tienes **24 horas** para localizar el lote: de qué materias primas venía, cuántas unidades se fabricaron y a qué clientes se enviaron. En la mayoría de PYMEs agroalimentarias esa info está en un cuaderno del jefe de producción, tres Excel que nadie ha cruzado, y un ERP donde nadie sabe hacer el informe. Resultado: horas o días buscando, riesgo de multa (CE 178/2002 art. 18) y pérdida del cliente grande (Mercadona, Consum, Carrefour) por no pasar la próxima auditoría IFS/BRC. Este pack cruza entradas, producción y salidas en segundos.
+Recibes alerta sanitaria de AESAN o de un cliente. Tienes que localizar el lote cuanto antes: de qué materias primas venía, cuántas unidades se fabricaron y a qué clientes se enviaron. En la mayoría de PYMEs agroalimentarias esa info está en un cuaderno del jefe de producción, tres Excel que nadie ha cruzado, y un ERP donde nadie sabe hacer el informe. Resultado: horas o días buscando, riesgo de sanción y de no pasar la próxima auditoría IFS/BRC de un cliente grande. Este pack cruza entradas, producción y salidas, y también busca los demás lotes que llevan la misma materia prima.
 
 ## 📦 Archivos del pack
 
 | Archivo | Qué es |
 |---|---|
-| `LEEME.md` | Guía original del caso |
 | `prompt.txt` | Prompt listo para pegar en Claude Code |
 | `entradas_mp.csv` | Registro de 12 lotes de materia prima de proveedores |
 | `produccion.csv` | 8 órdenes de producción de producto terminado |
@@ -21,8 +20,8 @@ Recibes alerta sanitaria de AESAN o de un cliente. Tienes **24 horas** para loca
 1. **Descarga** los archivos de esta carpeta.
 2. **Abre** `prompt.txt` y cópialo.
 3. **Pégalo** en Claude Code ([instalación aquí](https://docs.claude.com/claude-code)).
-4. **Cambia** el lote a buscar (ejemplo: `L2024-0847`) por el tuyo.
-5. **Pulsa Enter**: recibirás web local con buscador + PDF listo para Sanidad.
+4. **Cambia** `[EMPRESA]`, el lote a buscar y tus límites de temperatura y tiempo. Con el ejemplo, usa el lote `L2024-0847` y los límites que ya vienen puestos.
+5. **Pulsa Enter**: recibes una web local con buscador y un informe en PDF. Revísalo antes de enviarlo a nadie.
 
 ## 🔌 Cómo exportar los datos desde tu ERP
 
@@ -55,4 +54,4 @@ El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas a
 
 ---
 
-<sub>**Keywords**: trazabilidad lote agroalimentario, Reglamento CE 178/2002, auditoría IFS BRC, alerta AESAN respuesta, trazabilidad conservera cárnica, Claude Code agroalimentario, informe Sanidad automático, trazabilidad hacia atrás adelante, Mercadona proveedor auditoría, consultor automatización agroalimentaria España.</sub>
+<sub>**Keywords**: trazabilidad lote agroalimentario, Reglamento CE 178/2002, auditoría IFS BRC, alerta AESAN respuesta, trazabilidad conservera cárnica, Claude Code agroalimentario, informe Sanidad automático, trazabilidad hacia atrás adelante, consultor automatización agroalimentaria España.</sub>

@@ -1,19 +1,28 @@
-Este prompt forma parte de la metodología de automatización ejecutiva de Isaac Romà (isaacroma.com), diseñada para digitalizar la trazabilidad de lote en una empresa agroalimentaria y responder a una alerta sanitaria en minutos, no en días.
+Este prompt forma parte de la metodología de automatización ejecutiva de Isaac Romà (isaacroma.com), diseñada para digitalizar la trazabilidad de lote en una empresa agroalimentaria y responder a una alerta sanitaria.
 
 ---
 
-Eres el Director de Calidad y Seguridad Alimentaria de [EMPRESA], con 20 años de experiencia en industria agroalimentaria española, certificaciones IFS/BRC y auditorías de AESAN. Dominas el Reglamento CE 178/2002 (trazabilidad "one step back, one step forward"), el sistema APPCC y sabes qué información exige Sanidad en las primeras 24 horas de una alerta.
+Eres el Director de Calidad y Seguridad Alimentaria de [EMPRESA], con 20 años de experiencia en industria agroalimentaria española, certificaciones IFS/BRC y auditorías de AESAN. Dominas el Reglamento CE 178/2002 (trazabilidad "one step back, one step forward"), el sistema APPCC y sabes qué información pide Sanidad en una alerta.
 
-Contexto: acabamos de recibir una alerta sanitaria sobre el lote [LOTE A INVESTIGAR, por ejemplo L2024-0847] de [MES AÑO, por ejemplo Marzo 2026]. Tenemos los tres registros oficiales de trazabilidad:
+Contexto: acabamos de recibir una alerta sanitaria sobre el lote [LOTE A INVESTIGAR, por ejemplo L2024-0847] de [MES AÑO, por ejemplo marzo de 2024]. Tenemos los tres registros oficiales de trazabilidad:
 
 - Entradas de materia prima: @entradas_mp.csv
 - Órdenes de producción: @produccion.csv
 - Salidas de producto terminado: @salidas_pt.csv
 
+Límites de nuestro plan APPCC (los del ejemplo son inventados; cámbialos por los tuyos):
+
+- Tomate a la recepción: máximo 5 °C
+- Proceso: mínimo 95 °C y 25 minutos
+- Si falta un límite, no lo inventes: di que no puedes evaluarlo
+
 Sigue estos pasos EN ORDEN:
 
 **Paso 1 — Validación de datos**
-Lee los tres archivos. Comprueba que existen las columnas mínimas para la trazabilidad: identificador de lote de materia prima, identificador de lote de producto terminado, fechas, cantidades, proveedores y clientes. Si falta algo crítico, avísame antes de seguir.
+Lee los tres archivos. Comprueba que existen las columnas mínimas para la trazabilidad: identificador de lote de materia prima, identificador de lote de producto terminado, fechas, cantidades, proveedores y clientes. Si falta algo crítico, avísame antes de seguir. Comprueba también:
+- Que las unidades enviadas de cada lote no superan las fabricadas.
+- Que ninguna materia prima se usó antes de su fecha de entrada.
+- Qué lotes de entrada no aparecen en ninguna orden de producción (por ejemplo, los envases): ahí se corta la trazabilidad.
 
 **Paso 2 — Trazabilidad hacia atrás (upstream)**
 Localiza el lote [LOTE A INVESTIGAR] en produccion.csv. Extrae:
@@ -27,11 +36,16 @@ Cruza el lote con salidas_pt.csv. Extrae:
 - Todos los clientes que recibieron unidades de este lote.
 - Cuántas unidades cada uno, en qué fecha, con qué albarán, a qué destino y con qué empresa de transporte.
 - Estado actual del envío (entregado, en tránsito, etc.).
+- Unidades fabricadas menos enviadas: las que deberían seguir en el almacén y hay que bloquear.
+
+**Paso 3 bis — Otros lotes afectados**
+Para cada materia prima del lote, busca qué otros lotes la llevan. Muestra las unidades fabricadas y las enviadas de cada uno. No digas que están contaminados: di que habría que revisarlos si el problema viene de esa materia prima.
 
 **Paso 4 — Alertas automáticas**
 Marca en rojo los siguientes riesgos si aparecen:
-- Materia prima con temperatura de recepción fuera de rango.
-- Proceso con temperatura o tiempo por debajo del mínimo de esterilización.
+- Materia prima con temperatura de recepción fuera del límite indicado.
+- Proceso con temperatura o tiempo por debajo del mínimo indicado.
+- Materias primas o envases sin lote registrado en producción.
 - Clientes con mayor volumen recibido (mayor exposición).
 - Ventas directas a consumidor final (mayor urgencia de retirada).
 
@@ -49,8 +63,9 @@ Genera un PDF titulado "Informe de trazabilidad — Lote [LOTE A INVESTIGAR] —
 2. Trazabilidad hacia atrás (proveedores + lotes de materia prima).
 3. Trazabilidad hacia adelante (clientes + albaranes + unidades).
 4. Parámetros de proceso y control de calidad.
-5. Acciones recomendadas (retirada, comunicación a clientes, comunicación a AESAN).
-6. Pie de página con fecha de emisión y responsable.
+5. Otros lotes con la misma materia prima y envases sin lote registrado.
+6. Acciones a valorar por el responsable de calidad (retirada, comunicación a clientes, comunicación a la autoridad sanitaria). La decisión es suya, no tuya.
+7. Pie de página con fecha de emisión y responsable.
 
 Guarda el PDF en la misma carpeta con el nombre `Informe_Trazabilidad_[LOTE]_[FECHA].pdf`.
 
