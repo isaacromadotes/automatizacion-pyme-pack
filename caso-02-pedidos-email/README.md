@@ -1,16 +1,15 @@
-# Caso 02 · Pedidos por Email al ERP — De 3 minutos a 15 segundos sin errores
+# Caso 02 · Pedidos por Email al ERP — El pedido montado y comprobado con Claude Code
 
-> Pack listo para implementar en mayoristas y distribución. Resultado: pedidos del email introducidos en el ERP automáticamente, con validación de catálogo y stock. Ahorro medio: 105 min/día (35 pedidos × 3 min).
+> Pack listo para implementar en mayoristas y distribución. Resultado: el pedido del email montado con precios, descuento e IVA, y comprobado con tu catálogo y tu stock. Pasarlo al ERP lo haces tú.
 
 ## 🎯 Problema que resuelve
 
-En empresas mayoristas y de distribución, alguien del equipo copia pedidos del email (o WhatsApp) al ERP a mano. Línea por línea. Con 35 pedidos/día y 3 min cada uno, son **105 minutos diarios** copiando datos — y cada error de referencia, cantidad o precio llega al cliente. Este pack lee el email, identifica al cliente, valida referencias contra tu catálogo y comprueba stock. Si algo no cuadra, lo marca como excepción.
+En empresas mayoristas y de distribución, alguien del equipo copia pedidos del email (o WhatsApp) al ERP a mano. Línea por línea. Por ejemplo, con 35 pedidos al día y 3 minutos cada uno, serían 105 minutos diarios copiando datos — y cada error de referencia, cantidad o precio llega al cliente. Este pack lee el email, identifica al cliente, valida referencias contra tu catálogo y comprueba stock. Si algo no cuadra, lo marca como excepción.
 
 ## 📦 Archivos del pack
 
 | Archivo | Qué es |
 |---|---|
-| `LEEME.md` | Guía original del caso |
 | `prompt.txt` | Prompt listo para pegar en Claude Code |
 | `email_pedido.txt` | Email ficticio de un cliente (10 referencias) |
 | `catalogo_productos.csv` | Catálogo con 20 referencias, precios y familias |
@@ -32,7 +31,7 @@ En empresas mayoristas y de distribución, alguien del equipo copia pedidos del 
 | **A3 / Wolters Kluwer** | Almacén → Artículos → Exportar | Almacén → Stocks → Exportar | Ventas → Clientes → Exportar |
 | **Sage 50 / 200** | Inventario → Artículos → Excel | Inventario → Existencias | Ventas → Clientes |
 | **Holded** | Productos → Exportar CSV | Productos → Stock | Contactos → Clientes → Exportar |
-| **SAP Business One** | MM60 / tabla MARA | MMBE o MB52 | XD03 / tabla KNA1 |
+| **SAP Business One** | Inventario → Datos maestros de artículo | Inventario → Informes de inventario | Socios de negocio → Datos maestros |
 | **Odoo** | Inventario → Productos → Exportar | Inventario → Informes → Existencias | Contactos → Exportar |
 
 ⚠️ **Diseñado para mayoristas y distribución** (suministros industriales, ferretería, material eléctrico, fontanería). Para alimentación, textil o farmacia hay que ajustar familias y columnas del catálogo.
@@ -54,4 +53,4 @@ El pack es gratis. Si necesitas ayuda para adaptarlo a tu empresa, o necesitas a
 
 ---
 
-<sub>**Keywords**: pedidos email automatizados, OCR pedidos mayorista, automatización ERP distribución, Claude Code pedidos, entrada pedidos sin errores, integración email ERP, mayorista automatización IA, picking automatizado, validación referencias catálogo, consultor automatización mayorista España.</sub>
+<sub>**Keywords**: pedidos email automatizados, OCR pedidos mayorista, automatización ERP distribución, Claude Code pedidos, integración email ERP, mayorista automatización IA, picking automatizado, validación referencias catálogo, consultor automatización mayorista España.</sub>
