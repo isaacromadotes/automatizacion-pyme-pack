@@ -2,7 +2,7 @@
 
 ## El problema que resuelve
 
-Tienes 400.000€ en stock y no sabes cuánto sobra ni qué te va a faltar la semana que viene. El responsable de compras pide "por intuición", el almacén se llena de referencias que no se mueven y producción se para porque falta una pieza crítica. Este prompt analiza tu inventario completo, clasifica ABC, detecta sobrestock con el capital inmovilizado en euros y te avisa de las roturas antes de que paren la fábrica.
+Tienes el almacén lleno y no sabes cuánto sobra ni qué te va a faltar la semana que viene. El responsable de compras pide "por intuición", el almacén se llena de referencias que no se mueven y producción se para porque falta una pieza crítica. Este prompt analiza tu inventario completo, clasifica ABC, detecta sobrestock con el capital inmovilizado en euros y te avisa de las roturas antes de que paren la fábrica.
 
 ## Qué contiene este ZIP
 
@@ -22,9 +22,9 @@ Tienes 400.000€ en stock y no sabes cuánto sobra ni qué te va a faltar la se
 4. **Arrastra o copia** el archivo `prompt.txt` y los 3 CSV a la conversación de Claude Code
 5. **Cambia las variables** del prompt:
    - `[EMPRESA]` → el nombre de tu empresa
-   - `[MES AÑO]` → el mes de análisis (ej: "Septiembre 2026")
+   - `[FECHA DE CORTE]` → el día del recuento (con el ejemplo, 31 de agosto de 2026)
    - `@ruta/` → la ruta donde tienes tus CSV
-6. **Pulsa Enter** y deja que Claude trabaje (~2-3 minutos)
+6. **Pulsa Enter** y deja que Claude trabaje
 7. Recibirás: un dashboard web interactivo + un Excel con 4 pestañas + un PDF ejecutivo
 
 ## De dónde sacar los datos en tu ERP

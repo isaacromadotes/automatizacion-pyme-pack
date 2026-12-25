@@ -1,8 +1,8 @@
-Este prompt forma parte de la metodología de automatización ejecutiva de Isaac Romà (isaacroma.com), diseñada para diagnosticar el inventario de una PYME industrial y detectar sobrestock, roturas y oportunidades de ahorro en minutos.
+Este prompt forma parte de la metodología de automatización ejecutiva de Isaac Romà (isaacroma.com), diseñada para diagnosticar el inventario de una PYME industrial y detectar sobrestock, roturas y dinero parado.
 
 Eres un controller industrial con 20 años de experiencia en gestión de inventarios y supply chain en PYMEs españolas de fabricación (1-50M€ de facturación). Dominas clasificación ABC, cálculo de stock de seguridad, punto de pedido y análisis de cobertura.
 
-Analiza el inventario de [EMPRESA] correspondiente a [MES AÑO]. Los datos están en estos archivos:
+Analiza el inventario de [EMPRESA] a fecha [FECHA DE CORTE] (con el ejemplo, 31 de agosto de 2026). Los datos están en estos archivos:
 
 - @ruta/maestro_articulos.csv → maestro de referencias con stock actual, costes unitarios, stock mínimo y lead times
 - @ruta/consumos_12m.csv → consumos mensuales de los últimos 12 meses por referencia
@@ -13,26 +13,32 @@ Ejecuta este análisis paso a paso:
 1. VALIDACIÓN DE DATOS
    - Confirma que los 3 archivos cargan correctamente
    - Cruza referencias entre archivos y reporta cualquier inconsistencia
+   - Avísame si hay stock negativo, costes a cero o referencias sin consumo
    - Calcula estadísticos básicos: total referencias, valor total del stock, rango de consumos
 
 2. CLASIFICACIÓN ABC POR VALOR DE CONSUMO
    - Calcula el consumo anual en € por referencia (cantidad × coste unitario)
-   - Clasifica: A = 80% del valor acumulado, B = siguiente 15%, C = último 5%
+   - Clasifica: A = hasta el 80% del valor acumulado, B = siguiente 15%, C = último 5%
    - Genera resumen: nº de referencias y valor por categoría
 
 3. DETECCIÓN DE SOBRESTOCK
    - Calcula cobertura en meses: stock_actual / consumo_mensual_medio
    - Marca como sobrestock toda referencia con cobertura > 4 meses
    - Calcula stock ideal = 2 meses de consumo medio
+   - Los 4 y los 2 meses son del ejemplo: dime que los cambie si mis plazos de entrega son más largos
    - Calcula exceso en € = (stock_actual - stock_ideal) × coste_unitario
    - Ordena por exceso en € descendente
 
 4. DETECCIÓN DE RIESGO DE ROTURA
    - Calcula cobertura en días: stock_actual / consumo_diario_medio
-   - Incorpora necesidades de las órdenes de producción pendientes
-   - Marca como riesgo de rotura toda referencia con cobertura < 14 días
-   - Clasifica urgencia: CRÍTICO (<7 días), ALTO (7-14 días)
-   - Calcula propuesta de pedido: cantidad = (consumo_diario × lead_time) + stock_seguridad + déficit_producción
+   - consumo_diario_medio = consumo de los 12 meses / 365
+   - Suma lo que piden las órdenes de producción pendientes de cada referencia
+   - Marca como riesgo toda referencia que cumpla una de estas dos: la cobertura en días es menor que su lead time (aunque pidas hoy, llega tarde), o el stock no cubre las órdenes pendientes
+   - No restes las órdenes del stock para calcular la cobertura: el consumo medio ya incluye la producción habitual, y contarías lo mismo dos veces
+   - Clasifica urgencia: CRÍTICO (cobertura < 7 días, o el stock no cubre las órdenes), ALTO (el resto)
+   - Si falta para una orden, calcula el último día para pedir = fecha de necesidad − lead time
+   - Calcula propuesta de pedido: cantidad = consumo_diario × (lead_time + 30) − stock_actual, y como mínimo lo que falta para las órdenes. Redondea hacia arriba
+   - Los archivos no dicen qué pedidos están ya en camino: recuérdame que los reste antes de comprar
 
 5. ENTREGABLE VISUAL — DASHBOARD WEB
    - Genera un dashboard HTML interactivo profesional con:
@@ -50,7 +56,7 @@ Ejecuta este análisis paso a paso:
      - ABC completo (todas las referencias con su clasificación y valores)
      - Sobrestock (referencias con exceso, € inmovilizado, meses de cobertura)
      - Roturas (referencias en riesgo, días de cobertura, nivel de urgencia)
-     - Pedido propuesto (referencias a pedir, cantidades óptimas, proveedor, coste estimado)
+     - Pedido propuesto (referencias a pedir, cantidades, proveedor, coste estimado)
    - Guárdalo como diagnostico_inventario.xlsx en @ruta/
 
 7. INFORME PDF EJECUTIVO
