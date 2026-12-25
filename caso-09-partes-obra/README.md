@@ -1,10 +1,10 @@
-# Caso 09 · Partes de obra digitales — Elimina el papel y detecta sobrecostes en tiempo real
+# Caso 09 · Partes de trabajo en obra — Horas y coste de cada obra, cada semana
 
-> **Resultado clave:** Sustituye los partes en papel por un formulario móvil, imputa horas al tajo correcto el mismo día y detecta desviaciones de MOD cuando aún puedes corregir. Alerta automática al jefe de obra cuando una obra supera el 110% del presupuesto.
+> **Resultado clave:** Suma los partes de la semana, los compara con el presupuesto de mano de obra (MOD) y marca en rojo la obra que pasa del 110%. También prepara un formulario de muestra para el móvil. En el ejemplo inventado, una de las tres obras se pasa 570 € en una semana.
 
 ## 🎯 Problema que resuelve
 
-En construcción, los partes de trabajo siguen gestionándose en papel: el operario los rellena a medias en el tajo, se guardan arrugados en el bolsillo del mono, llegan el viernes a oficina (si llegan) y alguien los pasa al Excel el lunes siguiente. El resultado es demoledor para el margen: no sabes cuántas horas llevas gastadas en cada obra hasta dos o tres semanas tarde, cuando el sobrecoste ya está consumado y no puedes reaccionar. Las horas acaban imputadas a la obra que "se acuerda" el operario, las certificaciones salen tarde, el flujo de caja se resiente y aparecen discusiones con el cliente por horas que nadie puede justificar. Este caso automatiza el ciclo completo: formulario móvil para que el operario fiche horas por obra/tajo/partida al terminar la jornada, panel del jefe de obra con horas reales vs presupuesto MOD semanal, alerta roja automática al superar el umbral del 110% (estándar del sector), categorías del Convenio General de la Construcción integradas y PDF resumen semanal para dirección. Pensado para constructoras y promotoras españolas de 1-50M€ donde controlar la MOD a tiempo es la diferencia entre obra rentable y obra en pérdida.
+En construcción, los partes de trabajo siguen gestionándose en papel: el operario los rellena a medias en el tajo, se guardan arrugados en el bolsillo del mono, llegan el viernes a oficina (si llegan) y alguien los pasa al Excel el lunes siguiente. El resultado es demoledor para el margen: no sabes cuántas horas llevas gastadas en cada obra hasta dos o tres semanas tarde, cuando el sobrecoste ya está consumado y no puedes reaccionar. Las horas acaban imputadas a la obra que "se acuerda" el operario, las certificaciones salen tarde, el flujo de caja se resiente y aparecen discusiones con el cliente por horas que nadie puede justificar. Este caso prepara: panel del jefe de obra con horas reales vs presupuesto MOD semanal, aviso en rojo al superar el 110% (puedes cambiarlo), PDF resumen semanal para dirección y un formulario de muestra para apuntar horas desde el móvil. El formulario guarda los partes solo en ese móvil: para que lleguen a la oficina hay que montarlo aparte. Tampoco sustituye al registro de jornada obligatorio. Pensado para constructoras y promotoras españolas de 1-50M€.
 
 ## 📦 Archivos del pack
 
@@ -18,11 +18,11 @@ En construcción, los partes de trabajo siguen gestionándose en papel: el opera
 
 ## 🚀 Cómo usarlo en 5 pasos
 
-1. **Instala Claude Code** si aún no lo tienes: `npm install -g @anthropic-ai/claude-code` (requiere Node.js 18+ y cuenta Anthropic con API key). Guía oficial: [docs.anthropic.com/en/docs/claude-code](https://docs.anthropic.com/en/docs/claude-code)
+1. **Instala Claude Code** si aún no lo tienes: sigue la [guía oficial](https://docs.anthropic.com/en/docs/claude-code). Necesitas un plan de Claude.
 2. **Copia los 3 CSVs** del pack a una carpeta de tu ordenador (ej: `C:\Users\TU_USUARIO\Downloads\Partes Obra\`).
 3. **Abre tu terminal** (CMD, PowerShell o Terminal en Mac) y lanza `claude` desde la carpeta donde están los archivos.
-4. **Pega el `prompt.txt`** y antes de pulsar Enter sustituye las variables: `[EMPRESA]` por el nombre de tu constructora, `[SEMANA AÑO]` por el período a analizar (ej. "Semana 37 2026") y `@ruta/` por la ruta real de tus CSVs.
-5. **Pulsa Enter y espera**. Claude Code genera formulario móvil para fichar horas, panel del jefe de obra con horas reales vs presupuesto, alerta automática al superar el 110% y PDF resumen semanal para dirección.
+4. **Pega el `prompt.txt`** y antes de pulsar Enter sustituye las variables: `[EMPRESA]` por el nombre de tu constructora, `[SEMANA AÑO]` por el período a analizar (con el ejemplo, "Semana 39 2026") y `@ruta/` por la ruta real de tus CSVs.
+5. **Pulsa Enter y espera**. Claude Code genera un formulario de muestra para el móvil, panel del jefe de obra con horas reales vs presupuesto, aviso al superar el 110% y PDF resumen semanal para dirección.
 
 ## 🔌 Cómo exportar los datos desde tu ERP
 
@@ -35,7 +35,7 @@ En construcción, los partes de trabajo siguen gestionándose en papel: el opera
 | **Odoo (Project + Timesheets)** | Partes de horas → Filtrar → Descargar | Proyecto → Presupuesto analítico | Proyecto → Listado activos |
 | **Presto / Menfis** | Partes de trabajo → Consulta → Exportar CSV | Certificaciones → Presupuesto MOD | Diagrama → Obras activas |
 
-⚠️ **Nota de sector:** Este caso está diseñado específicamente para **constructoras y promotoras españolas** (obra civil, edificación, reformas, instalaciones). Contempla categorías del Convenio General de la Construcción, estructura obra→tajo→partida, presupuesto MOD semanal y umbral de alerta del 110% (estándar del sector). Si tu empresa es **industrial o de servicios**, el prompt sigue funcionando: sustituye "obra" por "proyecto" o "centro de coste" al pegar el prompt y ajusta el umbral de alerta.
+⚠️ **Nota de sector:** Este caso está diseñado específicamente para **constructoras y promotoras españolas** (obra civil, edificación, reformas, instalaciones). Contempla presupuesto MOD semanal, horas extra y un umbral de aviso del 110%, que puedes cambiar. El recargo de las horas extra ponlo según tu convenio. Si tu empresa es **industrial o de servicios**, el prompt sigue funcionando: sustituye "obra" por "proyecto" o "centro de coste" al pegar el prompt y ajusta el umbral de alerta.
 
 ## 📞 ¿Quieres implementarlo en tu empresa?
 

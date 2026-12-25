@@ -1,4 +1,4 @@
-Este prompt forma parte de la metodología de automatización ejecutiva de Isaac Romà (isaacroma.com), diseñada para digitalizar los partes de trabajo de una empresa constructora y detectar sobrecostes en tiempo real, en minutos.
+Este prompt forma parte de la metodología de automatización ejecutiva de Isaac Romà (isaacroma.com), diseñada para sumar los partes de trabajo de una empresa constructora y ver cada semana qué obra se pasa.
 
 ---
 
@@ -6,14 +6,17 @@ Actúa como Jefe de Producción senior con 20 años de experiencia en empresas c
 
 CONTEXTO
 - Empresa: [EMPRESA]
-- Semana analizada: [SEMANA AÑO]
+- Semana analizada: [SEMANA AÑO] (con el ejemplo, semana 39 de 2026: del 21 al 25 de septiembre)
+- Jornada ordinaria: 8 h al día
+- Recargo de las horas extra: 75% (es un ejemplo: pon el de tu convenio o tu acuerdo)
+- Días laborables del mes: 22, y 19 hasta el final de esta semana
 - Datos de entrada:
   · @ruta/partes_semana.csv (partes de trabajo diarios por operario)
   · @ruta/presupuesto_mod.csv (presupuesto de mano de obra por obra y semana)
   · @ruta/obras_activas.csv (maestro de obras en curso)
 
 OBJETIVO
-Digitalizar el sistema de partes de trabajo, consolidar horas reales por obra y trabajador, calcular coste de mano de obra ejecutado, compararlo con presupuesto y disparar alertas automáticas de sobrecoste. Entregar una web navegable y un PDF ejecutivo.
+Consolidar horas reales por obra y trabajador, calcular coste de mano de obra ejecutado, compararlo con presupuesto y avisar del sobrecoste. Entregar una web navegable y un PDF ejecutivo.
 
 PASOS
 
@@ -21,29 +24,30 @@ PASOS
    - Verifica que todas las obras de partes_semana.csv existen en obras_activas.csv
    - Detecta partes duplicados (mismo trabajador, misma fecha, misma obra)
    - Marca partes con horas anómalas (>12h o <4h en un día)
+   - Comprueba que las horas cuadran con la entrada, la salida y la pausa
    - Reporta incidencias detectadas antes de calcular
 
 2. CONSOLIDACIÓN
    - Agrupa horas por obra y por trabajador
    - Distingue horas ordinarias vs horas extra (>8h/día laborable, o sábado/domingo)
    - Calcula coste de mano de obra ejecutado usando el coste/hora medio de presupuesto_mod.csv
-   - Añade recargo del 75% a horas extra sobre coste ordinario
+   - Coste = horas totales × coste/hora + horas extra × coste/hora × recargo
 
 3. COMPARATIVA vs PRESUPUESTO
    - Por cada obra: horas reales vs horas presupuestadas, coste real vs presupuestado, % desviación
-   - Calcula acumulado mensual y proyección a fin de mes según ritmo actual
-   - Semáforo: verde (<95%), amarillo (95-110%), rojo (>110%)
+   - Proyección a fin de mes = horas acumuladas del mes (ya incluyen esta semana) / días laborables pasados × días laborables del mes. Compárala con las horas presupuestadas del mes
+   - Semáforo sobre el coste (coste real / presupuestado): verde (<95%), amarillo (95-110%), rojo (>110%)
 
 4. ALERTAS AUTOMÁTICAS
    - Genera alerta específica para cada obra en rojo, con formato:
-     "⚠️ [Nombre obra]: [X]h vs [Y]h presupuestadas, sobrecoste de [Z]€. Proyección fin de mes: [W]€ sobre presupuesto."
+     "⚠️ [Nombre obra]: [X]h vs [Y]h presupuestadas, sobrecoste de [Z]€. Al ritmo de este mes, [W] h sobre el presupuesto mensual."
    - Identifica trabajadores con más horas extra (posible sobrecarga o mala planificación)
-   - Detecta obras con muchas horas de peón vs oficial (posible baja productividad)
+   - Detecta obras con muchas horas de peón vs oficial (puede ser normal según la fase: pregúntalo, no lo des por malo)
 
 5. ENTREGABLE VISUAL — WEB
    Crea una web local con dos vistas:
 
-   a) VISTA MÓVIL — Formulario del operario
+   a) VISTA MÓVIL — Formulario de muestra para el operario
       - Selector de obra (dropdown con las obras activas)
       - Fecha (auto: hoy)
       - Trabajador (autocompletar)
@@ -52,6 +56,7 @@ PASOS
       - Material usado
       - Observaciones
       - Botón grande "ENVIAR PARTE"
+      - Al enviar, guarda el parte en ese navegador y deja descargar todos en CSV. Avisa en la pantalla de que no llega solo a la oficina
       - Diseño limpio, botones grandes, pensado para dedo con guante de obra
 
    b) VISTA DESKTOP — Panel del jefe de obra

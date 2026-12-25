@@ -12,7 +12,7 @@ Resultado: no sabes cuántas horas llevas gastadas en cada obra hasta que ya te 
 - Discusiones con clientes por horas no justificadas
 - Certificaciones que salen tarde y flujo de caja resentido
 
-Este pack te muestra cómo Claude Code monta un sistema de partes digitales funcional en minutos, con panel de jefe de obra y alerta automática de sobrecoste.
+Este pack te muestra cómo Claude Code suma los partes de la semana y monta un panel de jefe de obra con aviso de sobrecoste. También prepara un formulario de muestra para el móvil: guarda los partes solo en ese móvil, así que para que lleguen a la oficina hay que montarlo aparte.
 
 ---
 
@@ -58,14 +58,14 @@ Abre `prompt.txt`, copia todo su contenido y pégalo en Claude Code.
 ### 6. Cambia las variables
 Antes de pulsar Enter, sustituye:
 - `[EMPRESA]` → nombre de tu constructora
-- `[SEMANA AÑO]` → ej. "Semana 37 2026"
+- `[SEMANA AÑO]` → con el ejemplo, "Semana 39 2026"
 - Las rutas `@ruta/` → la ruta real donde tienes los CSVs
 
 ### 7. Enter y espera
 Claude Code te genera:
-- Formulario móvil para que el operario fiche horas
+- Formulario de muestra para apuntar horas desde el móvil
 - Panel del jefe de obra con horas por obra vs presupuesto
-- Alerta roja automática si la obra supera el 110% presupuestado
+- Aviso en rojo si la obra supera el 110% presupuestado
 - PDF resumen semanal para dirección
 
 ---
@@ -91,10 +91,11 @@ Si no tienes ERP y trabajas con Excel, exporta la hoja como CSV (Guardar como > 
 
 Este prompt está diseñado específicamente para **empresas constructoras y promotoras españolas** (obra civil, edificación, reformas). Contempla:
 
-- Categorías profesionales del Convenio General de la Construcción
-- Estructura obra > tajo > partida
+- Horas extra, con el recargo que tú pongas según tu convenio
 - Presupuesto de mano de obra (MOD) semanal
-- Umbral de alerta del 110% (estándar en control de producción)
+- Umbral de aviso del 110%, que puedes cambiar
+
+No sustituye al registro de jornada obligatorio.
 
 Si tu sector es distinto (industria, servicios), el prompt sigue funcionando pero cambia las etiquetas de "obra" por "proyecto" o "centro de coste" al pegar el prompt.
 
