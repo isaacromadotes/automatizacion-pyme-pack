@@ -1,6 +1,6 @@
 # Caso 52 · Informe trimestral de valor entregado al cliente — Convierte tu trabajo invisible en cifras y deja de negociar precio cada trimestre
 
-> El cliente ve una factura de 540 €/mes y no ve las 24 horas invertidas, las 12 declaraciones, las 4 sanciones evitadas ni los 3.400 € que le ahorras frente a un administrativo interno. Este pack lo pone encima de la mesa en PDF.
+> El cliente ve una factura de 540 €/mes y no ve las 16 horas invertidas, las 9 declaraciones, las 4 sanciones evitadas ni los 2.080 € que le ahorras frente a un administrativo interno. Este pack lo pone encima de la mesa en PDF.
 
 ## 🎯 Problema que resuelve
 
