@@ -32,6 +32,10 @@ d) Margen bruto en € (facturación − coste)
 e) Margen bruto en % (margen / facturación × 100)
 f) Coste medio por hora efectiva (coste total / horas totales)
 g) Tarifa implícita por hora (facturación / horas totales)
+h) Precio mensual para llegar al 25% de margen (coste / 0,75), si no llega
+i) Horas máximas al mes para llegar al 25% sin subir el precio (facturación × 0,75 / coste medio por hora), si no llega
+
+El margen sale antes de alquiler, programas y otros gastos generales, salvo que el coste por hora ya los incluya. Dilo en el resultado.
 
 Ordena de mayor a menor margen en € (ranking de rentabilidad).
 
@@ -46,7 +50,7 @@ Para cada cliente, en función de su semáforo y sus métricas, asigna UNA recom
 - **Mantener**: margen verde, relación sana
 - **Subir precio**: margen ámbar, el cliente consume más de lo que paga pero la relación es rescatable con un ajuste de tarifa
 - **Reducir scope**: margen ámbar/rojo, el problema es que se dedican demasiadas horas → limitar alcance del servicio
-- **Salir**: margen rojo profundo (negativo), la relación destruye valor y no es viable ajustarla
+- **Salir**: solo si el margen es negativo y no es viable ni subir el precio ni reducir horas. Con un solo mes no se puede saber: di que hay que mirar varios meses antes de decidirlo
 
 PASO 5 — ALERTAS AUTOMÁTICAS
 Genera alertas si detectas:
@@ -54,6 +58,7 @@ Genera alertas si detectas:
 - Algún empleado que dedica más del 60% de sus horas a un solo cliente (riesgo de dependencia)
 - Diferencia entre la tarifa implícita más alta y más baja superior a 2x (inconsistencia de precios)
 - Algún cliente cuyo coste supera el 30% del coste total del equipo (concentración de riesgo)
+- Horas que no están asignadas a ningún cliente, si aparecen: no las repartas sin decirlo
 
 PASO 6 — DASHBOARD HTML INTERACTIVO
 Genera un archivo HTML completo y profesional llamado "dashboard_rentabilidad_clientes.html" con:
@@ -78,7 +83,7 @@ f) Detalle por cliente expandible (clic): desglose de qué empleados trabajan en
 g) Pie de página: "Dashboard generado con Claude Code · Metodología Isaac Romà · isaacroma.com"
 
 INTERACTIVIDAD:
-- Filtro por semáforo (mostrar solo verdes, ámabar o rojos)
+- Filtro por semáforo (mostrar solo verdes, ámbar o rojos)
 - Ordenar tabla por cualquier columna al hacer clic en la cabecera
 - Tooltip en el gráfico con datos exactos al pasar el ratón
 - Detalle expandible por cliente
@@ -90,7 +95,7 @@ Muestra en la terminal un resumen de 5 líneas máximo con:
 - Cliente más rentable y su margen
 - Cliente menos rentable y cuánto pierde
 - Recomendación principal para el gerente/CFO
-- Total de margen que se podría recuperar si se actúa sobre los clientes en rojo
+- Cuánto margen se recuperaría si los clientes en rojo llegaran al 25%. Es un cálculo, no una promesa
 
 ---
 

@@ -4,7 +4,7 @@
 
 La mayoría de empresas de servicios (consultoras, asesorías, ingenierías, agencias) facturan por cliente pero **no cruzan las horas reales de su equipo con lo que cobran**. El resultado: clientes que parecen buenos porque facturan mucho, pero que en realidad consumen más recursos de los que generan.
 
-Este caso analiza 8 clientes de una consultora ficticia ("Consulting Horizonte S.L.") y descubre que **el 2º cliente en facturación (4.200€/mes) cuesta 5.100€ en horas reales → pierde 900€/mes**.
+Este caso analiza 8 clientes de una consultora ficticia ("Consulting Horizonte S.L.") y descubre que **el 2º cliente en facturación (4.200€/mes) cuesta 4.984 € en horas reales → pierde 784 €/mes**.
 
 Sin este análisis, estás vendiendo a ciegas.
 
@@ -25,15 +25,12 @@ Sin este análisis, estás vendiendo a ciegas.
 ## Cómo usarlo paso a paso
 
 ### 1. Instala Claude Code (si no lo tienes)
-```
-npm install -g @anthropic-ai/claude-code
-```
-Necesitas Node.js 18+ y una cuenta en Anthropic con API key.
+Sigue la guía oficial: https://docs.anthropic.com/en/docs/claude-code. Necesitas un plan de Claude.
 
 ### 2. Copia los archivos CSV a una carpeta
 Copia `horas_equipo.csv`, `costes_empleado.csv` y `facturacion_clientes.csv` a una carpeta de tu ordenador. Por ejemplo:
 ```
-C:\Users\TU_USUARIO\Downloads\Ejemplo Claude Code\Vídeo 06\
+C:\Users\TU_USUARIO\Downloads\Rentabilidad\
 ```
 
 ### 3. Abre Claude Code
