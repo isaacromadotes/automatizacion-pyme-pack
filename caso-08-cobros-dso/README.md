@@ -1,10 +1,10 @@
-# Caso 08 · Sistema de cobros y reducción de DSO — Libera cientos de miles de euros de liquidez
+# Caso 08 · Gestión de cobros — Quién te debe, desde cuándo y qué decirle
 
-> **Resultado clave:** Automatiza el ciclo de cobros, reduce el DSO de 78 a 54 días y libera +450.000€ de liquidez inmediata en una empresa de 7M€ de facturación. Reclamaciones escalonadas, bloqueo automático de pedidos a morosos y dashboard de riesgo en tiempo real.
+> **Resultado clave:** Calcula cuánto tardas en cobrar (DSO), ordena la deuda por antigüedad, redacta los emails de reclamación y propone a qué clientes frenar los pedidos. En el ejemplo inventado hay 40 facturas vencidas por 815.330 € y un DSO de 85 días.
 
 ## 🎯 Problema que resuelve
 
-En la mayoría de PYMEs mayoristas y de distribución españolas los cobros se gestionan de forma manual y reactiva: alguien revisa las facturas vencidas en el ERP cuando tiene tiempo, envía recordatorios sin un criterio claro, y los nuevos pedidos siguen entrando aunque el cliente arrastre deuda antigua. El resultado es un DSO (Days Sales Outstanding) disparado — habitualmente entre 75 y 90 días en el sector — que atrapa cientos de miles de euros en cuentas por cobrar y obliga a la empresa a financiarse con póliza para pagar nóminas y proveedores. Peor aún: el equipo comercial no tiene visibilidad del riesgo cliente, el financiero no tiene criterios automáticos de bloqueo, y las reclamaciones se envían tarde, mal o nunca. Este caso automatiza el ciclo completo: cálculo del DSO real, clasificación de deuda por antigüedad (0-30, 31-60, 61-90, +90), generación de emails de reclamación escalonados por tramo, reglas automáticas de bloqueo de pedidos por límite de crédito y antigüedad de deuda, y dashboard interactivo de riesgo cliente. Pensado para PYMEs mayoristas de 1-50M€ donde reducir 20-25 días de DSO puede liberar entre 300.000€ y 1,5M€ de caja.
+En la mayoría de PYMEs mayoristas y de distribución españolas los cobros se gestionan de forma manual y reactiva: alguien revisa las facturas vencidas en el ERP cuando tiene tiempo, envía recordatorios sin un criterio claro, y los nuevos pedidos siguen entrando aunque el cliente arrastre deuda antigua. El resultado es que cobras tarde (un DSO alto) y tiras de póliza para pagar nóminas y proveedores. Peor aún: el equipo comercial no tiene visibilidad del riesgo cliente, el financiero no tiene criterios automáticos de bloqueo, y las reclamaciones se envían tarde, mal o nunca. Este caso prepara el trabajo: cálculo del DSO real, clasificación de deuda por antigüedad (0-30, 31-60, 61-90, +90), generación de emails de reclamación escalonados por tramo, propuesta de bloqueo de pedidos por límite de crédito y antigüedad de deuda, y dashboard interactivo de riesgo cliente. No envía los emails ni bloquea nada en tu ERP: eso lo decides tú. Pensado para PYMEs mayoristas de 1-50M€.
 
 ## 📦 Archivos del pack
 
@@ -17,10 +17,10 @@ En la mayoría de PYMEs mayoristas y de distribución españolas los cobros se g
 
 ## 🚀 Cómo usarlo en 5 pasos
 
-1. **Instala Claude Code** si aún no lo tienes: `npm install -g @anthropic-ai/claude-code` (requiere Node.js 18+ y cuenta Anthropic con API key). Guía oficial: [docs.anthropic.com/en/docs/claude-code](https://docs.anthropic.com/en/docs/claude-code)
+1. **Instala Claude Code** si aún no lo tienes: sigue la [guía oficial](https://docs.anthropic.com/en/docs/claude-code). Necesitas un plan de Claude.
 2. **Copia los 2 CSVs** del pack a una carpeta de tu ordenador (ej: `C:\Users\TU_USUARIO\Downloads\Cobros\`). Si quieres probar con datos reales, sustituye los archivos manteniendo las mismas columnas.
 3. **Abre tu terminal** (CMD, PowerShell o Terminal en Mac) y lanza `claude` desde la carpeta donde están los archivos.
-4. **Pega el `prompt.txt`** y antes de pulsar Enter sustituye las variables: `[EMPRESA]` por el nombre de tu empresa, `[MES AÑO]` por el período a analizar y `@ruta/` por la ruta real de tus CSVs.
+4. **Pega el `prompt.txt`** y antes de pulsar Enter sustituye las variables: `[EMPRESA]` por el nombre de tu empresa, `[FECHA DE CORTE]` por el día del listado (con el ejemplo, 15 de septiembre de 2026) y `@ruta/` por la ruta real de tus CSVs.
 5. **Pulsa Enter y espera**. Claude Code calcula el DSO, clasifica la deuda por antigüedad, genera emails de reclamación escalonados, aplica reglas de bloqueo y entrega un dashboard HTML interactivo + Excel + PDF ejecutivo.
 
 ## 🔌 Cómo exportar los datos desde tu ERP

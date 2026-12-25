@@ -1,10 +1,10 @@
-# Caso 08 — Sistema de Cobros y Reducción de DSO
+# Caso 08 — Gestión de cobros
 
 ## El problema
 
-En muchas PYMEs mayoristas españolas, los cobros se gestionan de forma manual: alguien revisa las facturas vencidas en el ERP, envía recordatorios cuando se acuerda, y los pedidos siguen entrando aunque el cliente tenga deuda antigua. El resultado es un DSO (Days Sales Outstanding) disparado — habitualmente entre 75 y 90 días — que atrapa cientos de miles de euros en cuentas por cobrar.
+En muchas PYMEs mayoristas españolas, los cobros se gestionan de forma manual: alguien revisa las facturas vencidas en el ERP, envía recordatorios cuando se acuerda, y los pedidos siguen entrando aunque el cliente tenga deuda antigua. El resultado es que cobras tarde (un DSO alto) y ese dinero no está en tu cuenta.
 
-En una empresa de 7M€ de facturación, pasar de un DSO de 78 a 54 días libera más de 450.000€ de liquidez inmediata.
+En el ejemplo inventado, la empresa tarda 85 días en cobrar. Cobrar 10 días antes serían unos 170.000 € más en el banco. Es una cuenta, no una promesa.
 
 ## Qué contiene este ZIP
 
@@ -27,11 +27,11 @@ Copia los dos CSVs (`facturas_emitidas.csv` y `maestro_clientes.csv`) a una carp
 Abre tu terminal, escribe `claude` y pega el contenido de `prompt.txt`. Antes de pulsar Enter:
 
 - Sustituye `[EMPRESA]` por el nombre de tu empresa
-- Sustituye `[MES AÑO]` por el periodo (ej: "Septiembre 2026")
+- Sustituye `[FECHA DE CORTE]` por el día del listado (con el ejemplo, 15 de septiembre de 2026)
 - Ajusta la ruta `@ruta/` para que apunte a la carpeta donde tienes los CSVs
 
 ### 4. Pulsa Enter y espera
-Claude Code analizará las facturas, calculará el DSO, clasificará la deuda por antigüedad, generará emails de reclamación escalonados, aplicará reglas de bloqueo y creará un dashboard web interactivo + entregables en Excel y PDF.
+Claude Code analizará las facturas, calculará el DSO, clasificará la deuda por antigüedad, generará emails de reclamación escalonados, propondrá qué pedidos frenar y creará un dashboard web interactivo + entregables en Excel y PDF. No envía nada: los emails los revisas y los mandas tú.
 
 ## De dónde sacar los datos en tu ERP
 
