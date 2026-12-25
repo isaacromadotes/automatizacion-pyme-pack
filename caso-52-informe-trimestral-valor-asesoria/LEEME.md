@@ -4,7 +4,7 @@
 
 Tu cliente negocia tu precio cada trimestre. Te pide descuentos. Compara presupuestos con la asesoría de al lado. No es porque seas caro: es porque **no percibe el valor** que recibe.
 
-El cliente ve una factura de 540€/mes. No ve las 24 horas que invertiste, las 12 declaraciones presentadas, los 4 problemas fiscales que le resolviste antes de que se convirtieran en una sanción, ni los 3.400€ que le ahorras cada trimestre frente a tener un administrativo interno.
+El cliente ve una factura de 540€/mes. No ve las 16 horas que invertiste, las 9 declaraciones presentadas, los 4 problemas fiscales que le resolviste antes de que se convirtieran en una sanción, ni los 2.080€ que le ahorras cada trimestre frente a tener un administrativo interno.
 
 Este prompt genera un **informe trimestral de valor entregado** en PDF profesional que convierte tu trabajo invisible en cifras tangibles. Se lo mandas al cliente cada 3 meses. El precio deja de ser el tema.
 
